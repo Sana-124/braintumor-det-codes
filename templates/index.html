@@ -1,0 +1,57 @@
+{% extends "import.html" %}
+
+{% block content %}
+
+<!-- Link to Google Fonts for Lora -->
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+
+<center>
+    <br>
+    <!-- Title with individual letter animation for "Brain Tumor Detection" -->
+    <h2 id="title" class="animated-text">
+        <span class="letter">B</span>
+        <span class="letter">r</span>
+        <span class="letter">a</span>
+        <span class="letter">i</span>
+        <span class="letter">n</span>
+        <span class="letter"> </span>
+        <span class="letter">T</span>
+        <span class="letter">u</span>
+        <span class="letter">m</span>
+        <span class="letter">o</span>
+        <span class="letter">r</span>
+        <span class="letter"> </span>
+        <span class="letter">D</span>
+        <span class="letter">e</span>
+        <span class="letter">t</span>
+        <span class="letter">e</span>
+        <span class="letter">c</span>
+        <span class="letter">t</span>
+        <span class="letter">i</span>
+        <span class="letter">o</span>
+        <span class="letter">n</span>
+    </h2>
+    <br>
+
+    <!-- Upload Form -->
+    <form id="upload-file" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" class="btn-upload" id="imageUpload" accept=".png, .jpg, .jpeg">
+    </form>
+
+    <!-- Image Preview and Predict Button -->
+    <div class="image-section" style="display:none; margin-top: 20px;">
+        <img id="imagePreview" class="img-preview" src="#" />
+        <br><br>
+        <button type="button" class="btn-predict" id="btn-predict">Predict!</button>
+    </div>
+
+    <!-- Loader Animation -->
+    <div class="loader" style="display:none;"></div>
+
+    <!-- Result Display -->
+    <h3 id="result" class="animated-result">
+        <span></span>
+    </h3>
+</center><br><br>
+
+{% endblock %}
